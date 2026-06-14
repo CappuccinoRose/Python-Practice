@@ -1,0 +1,9 @@
+使用说明：
+确保Excel文件存在：
+文件路径要正确
+必须包含：评价内容, 评价星级, 标注
+可选包含：级别, 时间
+运行环境：
+Python 3.6+
+必需库：pandas, numpy, scikit-learn, matplotlib, seaborn
+可选库：imbalanced-learn, openpyxl

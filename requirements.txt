@@ -1,0 +1,12 @@
+flask
+imbalanced-learn
+lxml
+matplotlib
+numpy
+pandas
+plotly
+python-docx
+scikit-learn
+scipy
+seaborn
+statsmodels

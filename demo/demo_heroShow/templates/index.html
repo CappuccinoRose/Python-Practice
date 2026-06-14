@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Made by CappuccinoRose</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+   <div class="list">
+    <h1>王者荣耀-英雄</h1>
+    {% if hero %}
+    <ul class="hero-list">
+        {% for name, image in hero %}
+        <li>
+            <img src="{{ image }}" alt="{{ name }}" width="90px" height="90px" margin-bottom="10px">
+            <span>{{ name }}</span>
+        </li>
+        {% endfor %}
+    </ul>
+    {% endif %}   
+   </div>
+</body>
+</html>
